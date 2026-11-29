@@ -121,7 +121,7 @@ def push_github(text):
     resp = requests.post(
         f"https://api.github.com/repos/{config.GITHUB_REPO}/issues/{config.GITHUB_ISSUE}/comments",
         headers={
-            "Authorization": f"Bearer {token}",
+            "Authorization": f"token {token}",
             "Accept": "application/vnd.github+json",
             "User-Agent": "opportunity-monitor",
         },
